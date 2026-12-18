@@ -1,0 +1,49 @@
+# TailorPro
+
+Smart Tailoring Management and AI Assistant System – final year project.
+Offline-first Android app (Flutter) for an individual tailor: customers, measurements, orders, payments (khata),
+dashboard, reminders, encrypted local database, automatic cloud backup and an offline Urdu / Roman Urdu / English assistant.
+
+## Status (iterative plan, 19 steps)
+
+| # | Step | Status |
+|---|---|---|
+| 1 | Requirement analysis | done |
+| 2 | System design | done |
+| 3 | Feasibility spikes | done |
+| 4 | **UI development** (this build: screens with demo data) | **in progress / this commit** |
+| 5–19 | Dataset, security, modules, AI, backup, testing, final APK | planned |
+
+## What is in this build (Day 4)
+Interface only, with in-memory demo data (nothing is saved after closing the app yet):
+PIN lock (demo PIN `1234`), dashboard + 14-day calendar strip, customers with Urdu/Roman search, customer detail,
+measurement forms with ¼ ½ ¾ keypad and version history, orders (categories, items, totals, status flow, cancel with
+refund/credit), payments with receipt preview, assistant screen (demo keyword engine, confirmation card), settings,
+English / Urdu with right-to-left layout.
+
+## Install on a phone
+Every push builds an APK with GitHub Actions. On `main` it is attached to a release (see **Releases**).
+Download `tailorpro-demo.apk` on the phone and install it (allow "install unknown apps" for the browser once).
+Branch builds upload the APK as a workflow artifact instead.
+
+Build logs are written to the `ci-logs` branch after every run.
+
+## Build locally
+```
+flutter create --platforms=android --org com.tailorpro --project-name tailorpro .   # generates android/ once
+flutter pub get
+flutter test
+flutter run            # or: flutter build apk --release
+```
+
+## Layout
+```
+lib/
+  core/        theme, strings (English + Urdu), formatting, Roman Urdu normaliser, shared widgets, measurement keypad
+  data/        models, garment templates (proposal 6.3), in-memory demo store
+  state/       app settings + lock state (Provider)
+  ai/          demo assistant (replaced by the trained offline model on Days 12–16)
+  screens/     one file per screen
+test/          unit tests (name matching, money, balances, order totals)
+```
+Design documents (requirements, system design, security design, database schema, feasibility report) are kept with the project documentation.
