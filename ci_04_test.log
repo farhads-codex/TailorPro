@@ -1,0 +1,45 @@
+
+::group::✅ Passing tests
+✅ /home/runner/work/TailorPro/TailorPro/test/roman_normalizer_test.dart: Ali / Aly / Urdu give the same key
+✅ /home/runner/work/TailorPro/TailorPro/test/roman_normalizer_test.dart: Mohammad and Muhammad share key and skeleton
+✅ /home/runner/work/TailorPro/TailorPro/test/roman_normalizer_test.dart: Waqas and Vaqas match
+✅ /home/runner/work/TailorPro/TailorPro/test/schema_splitter_test.dart: schema.sql splits into the expected statements
+✅ /home/runner/work/TailorPro/TailorPro/test/roman_normalizer_test.dart: skeleton is per word
+✅ /home/runner/work/TailorPro/TailorPro/test/schema_splitter_test.dart: plain SQLite header detection
+✅ /home/runner/work/TailorPro/TailorPro/test/pin_hasher_test.dart: PBKDF2-HMAC-SHA256 known vectors
+✅ /home/runner/work/TailorPro/TailorPro/test/pin_hasher_test.dart: create and verify a PIN
+✅ /home/runner/work/TailorPro/TailorPro/test/pin_hasher_test.dart: two hashes of the same PIN differ (random salt)
+✅ /home/runner/work/TailorPro/TailorPro/test/firebase_auth_client_test.dart: missing API key reports NOT_CONFIGURED
+✅ /home/runner/work/TailorPro/TailorPro/test/firebase_auth_client_test.dart: error message maps to its first token
+✅ /home/runner/work/TailorPro/TailorPro/test/firebase_auth_client_test.dart: success returns a session
+✅ /home/runner/work/TailorPro/TailorPro/test/firebase_auth_client_test.dart: network failure maps to network
+✅ /home/runner/work/TailorPro/TailorPro/test/format_test.dart: money formatting
+✅ /home/runner/work/TailorPro/TailorPro/test/format_test.dart: quarter inches
+✅ /home/runner/work/TailorPro/TailorPro/test/format_test.dart: balance rules: cancel keeps payments as credit, refund is a negative payment
+✅ /home/runner/work/TailorPro/TailorPro/test/format_test.dart: order total = items + urgent charge - extended discount
+✅ /home/runner/work/TailorPro/TailorPro/test/format_test.dart: search finds Roman and Urdu spellings
+test/widget_test.dart:16:35: Error: Couldn't find constructor 'MyApp'.
+    await tester.pumpWidget(const MyApp());
+                                  ^^^^^
+✅ /home/runner/work/TailorPro/TailorPro/test/security_controller_test.dart: fresh install needs an account
+✅ /home/runner/work/TailorPro/TailorPro/test/security_controller_test.dart: sign-up, set PIN, lock, unlock
+✅ /home/runner/work/TailorPro/TailorPro/test/security_controller_test.dart: wrong PIN lockout survives a restart
+✅ /home/runner/work/TailorPro/TailorPro/test/security_controller_test.dart: change PIN
+✅ /home/runner/work/TailorPro/TailorPro/test/security_controller_test.dart: forgot PIN needs the account password
+✅ /home/runner/work/TailorPro/TailorPro/test/security_controller_test.dart: cloud rules not ready: sign-up still works, key marked pending
+✅ /home/runner/work/TailorPro/TailorPro/test/security_controller_test.dart: sign out erases local data
+✅ /home/runner/work/TailorPro/TailorPro/test/security_controller_test.dart: auto-lock after the chosen time in background
+::endgroup::
+::group::❌ loading /home/runner/work/TailorPro/TailorPro/test/widget_test.dart (failed)
+Failed to load "/home/runner/work/TailorPro/TailorPro/test/widget_test.dart":
+Compilation failed for testPath=/home/runner/work/TailorPro/TailorPro/test/widget_test.dart: test/widget_test.dart:16:35: Error: Couldn't find constructor 'MyApp'.
+    await tester.pumpWidget(const MyApp());
+                                  ^^^^^
+.
+
+::endgroup::
+::group::✅ Passing tests
+✅ /home/runner/work/TailorPro/TailorPro/test/lockout_test.dart: lockout schedule
+::endgroup::
+
+::error::27 tests passed, 1 failed.
